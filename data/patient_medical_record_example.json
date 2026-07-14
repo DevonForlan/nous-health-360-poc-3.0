@@ -1,0 +1,87 @@
+{
+  "patient_id": "P000001",
+  "name": "王小美",
+  "gender": "female",
+  "birth_date": "1970-05-12",
+  "data_source": "SYNTHETIC",
+  "last_visit_date": "2026-03-20",
+  "recommended_followup_date": "2026-06-20",
+  "conditions": [
+    {
+      "condition_id": "C000001",
+      "code": "E11",
+      "name": "第二型糖尿病",
+      "diagnosed_date": "2023-01-10",
+      "status": "active"
+    }
+  ],
+  "encounters": [
+    {
+      "encounter_id": "E000001",
+      "encounter_date": "2026-03-20",
+      "department": "新陳代謝科",
+      "encounter_type": "outpatient",
+      "chief_complaint": "糖尿病定期追蹤"
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "O000001",
+      "type": "HbA1c",
+      "value": 8.7,
+      "unit": "%",
+      "reference_low": null,
+      "reference_high": 7.0,
+      "abnormal_flag": true,
+      "observed_at": "2026-03-20"
+    }
+  ],
+  "medications": [
+    {
+      "medication_id": "M000001",
+      "name": "Metformin",
+      "dosage": "500 mg",
+      "frequency": "每日兩次",
+      "start_date": "2025-01-15",
+      "end_date": null,
+      "status": "active"
+    }
+  ],
+  "clinical_notes": [
+    {
+      "note_id": "N000001",
+      "encounter_id": "E000001",
+      "note_type": "SOAP",
+      "recorded_at": "2026-03-20T10:30:00+08:00",
+      "content": "病患糖化血色素持續升高，建議三個月內回診追蹤。"
+    }
+  ],
+  "appointments": [
+    {
+      "appointment_id": "A000001",
+      "scheduled_date": "2026-06-20",
+      "department": "新陳代謝科",
+      "status": "missed"
+    }
+  ],
+  "timeline": [
+    {
+      "event_date": "2023-01-10",
+      "event_type": "diagnosis",
+      "title": "確診第二型糖尿病",
+      "description": "建立第二型糖尿病診斷紀錄。"
+    },
+    {
+      "event_date": "2026-03-20",
+      "event_type": "laboratory",
+      "title": "HbA1c 8.7%",
+      "description": "糖化血色素高於控制目標。"
+    },
+    {
+      "event_date": "2026-06-20",
+      "event_type": "appointment",
+      "title": "建議回診日期",
+      "description": "病患未依建議日期完成回診。"
+    }
+  ]
+}
