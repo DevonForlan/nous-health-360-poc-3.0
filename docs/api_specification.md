@@ -2,16 +2,16 @@
 
 ## GET /api/patients/{patient_id}/medical-record
 
-查詢單一病患的整合病歷。第一版測試病患為 `P000001`。
+Retrieve the integrated medical record for a single patient. The first test patient is `P000001`.
 
-### 成功回應
+### Successful Response
 
 - HTTP 200
 - `success=true`
-- `data` 包含病患、診斷、就診、檢驗、用藥、病歷、預約與時間軸。
-- `request_id` 可由呼叫端以 `X-Request-ID` 傳入；未提供時由 API 產生。
+- `data` contains the patient, diagnoses, encounters, observations, medications, clinical notes, appointments, and timeline.
+- The caller may supply `request_id` through `X-Request-ID`; otherwise the API generates it.
 
-### 查無病患
+### Patient Not Found
 
 - HTTP 404
-- error code：`PATIENT_NOT_FOUND`
+- Error code: `PATIENT_NOT_FOUND`
